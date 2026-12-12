@@ -1,0 +1,70 @@
+{
+  "updated": "2026-12-11",
+  "total": 1183,
+  "by_source": {
+    "osm": 1079,
+    "city": 104
+  },
+  "by_muni": {
+    "Adjala-Tosorontio": {
+      "city": 0,
+      "osm": 9
+    },
+    "Aurora": {
+      "city": 0,
+      "osm": 22
+    },
+    "Bradford West Gwillimbury": {
+      "city": 0,
+      "osm": 13
+    },
+    "East Gwillimbury": {
+      "city": 0,
+      "osm": 9
+    },
+    "Essa": {
+      "city": 0,
+      "osm": 15
+    },
+    "Georgina": {
+      "city": 0,
+      "osm": 19
+    },
+    "Innisfil": {
+      "city": 0,
+      "osm": 9
+    },
+    "King": {
+      "city": 0,
+      "osm": 7
+    },
+    "Markham": {
+      "city": 1,
+      "osm": 75
+    },
+    "New Tecumseth": {
+      "city": 0,
+      "osm": 20
+    },
+    "Newmarket": {
+      "city": 0,
+      "osm": 25
+    },
+    "Richmond Hill": {
+      "city": 1,
+      "osm": 48
+    },
+    "Toronto": {
+      "city": 102,
+      "osm": 729
+    },
+    "Vaughan": {
+      "city": 0,
+      "osm": 67
+    },
+    "Whitchurch-Stouffville": {
+      "city": 0,
+      "osm": 12
+    }
+  }
+}
