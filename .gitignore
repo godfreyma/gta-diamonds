@@ -1,0 +1,12 @@
+.venv/
+.venv-ls/
+__pycache__/
+chips/
+dataset/
+dataset.zip
+data/raw/
+data/interim/
+data/processed/candidate_areas.geojson
+models/*.pt
+runs/
+.env
